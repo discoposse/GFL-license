@@ -1,4 +1,4 @@
-# GFL – Good Fucking License
+# GFL – Good Fucking Luck License
 
 **The MIT License, but make it honest.**
 
